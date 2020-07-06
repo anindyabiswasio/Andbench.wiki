@@ -1,3 +1,4 @@
+# Azure
 * Server : B1MS
 * Provider : Azure
 *  CPU Score : 137540
