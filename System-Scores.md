@@ -10,3 +10,9 @@
 * SSD
 
 ***
+* Server : B2MS
+* Provider : Azure
+* CPU Score : 148504
+* Write Speed Score : 12773
+* Read Speed Score : 11438
+* SSD
